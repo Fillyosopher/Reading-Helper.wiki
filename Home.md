@@ -21,7 +21,7 @@ Welcome to the Reading-Helper wiki!
 
 
 # Chrome Installation Instructions:
-1. Click the green Code button above, then click "Download ZIP"
+1. Open [This page](https://github.com/Fillyosopher/Reading-Helper/blob/main/readable_text.js), Click the green Code button above, then click "Download ZIP"
 
 ![Download Button](https://i.imgur.com/16eUK22.png)
 
